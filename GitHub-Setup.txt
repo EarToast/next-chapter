@@ -1,0 +1,16 @@
+THE ROAD TO MY NEXT CHAPTER
+Only index.html goes on GitHub. All artwork and code are embedded.
+
+1. Extract the ZIP. Double-click index.html to try it locally. This preview has separate browser storage from the published site.
+2. Open your existing GitHub repository. Check Settings > Pages > Build and deployment. Leave the settings unchanged.
+3. If the source is Deploy from a branch, note the branch and folder. Return to Code and select that branch. For /(root), stay at the top level. For /docs, open docs.
+4. Download the existing index.html into a separate backup folder before replacing it. Keep its original filename. Save any custom dates from your old site separately. If you do not see index.html, check the branch and folder before continuing.
+5. In that same folder choose Add file > Upload files. Drag ONLY the extracted index.html into GitHub. Confirm the filename is index.html with no extra numbers or .txt extension. Leave all other files alone. Choose Commit changes, enter “Update countdown to Midnight Meadow” and commit to the publishing branch. If protected, create a branch and merge a pull request into the publishing branch.
+6. Check Actions for a successful Pages deployment. Allow up to 10 minutes. Open Settings > Pages > Visit site. On Windows press Ctrl+Shift+R if the old page remains.
+7. To roll back, upload the original backup index.html to the same branch and folder and commit again.
+
+If Source says GitHub Actions, check the workflow in .github/workflows for the folder that it publishes. For a direct static upload replace index.html in that source folder. For a generated build, first identify how the workflow creates the published index.html. Do not overwrite a framework template or change Pages settings blindly.
+
+Use the gear to edit dates and export or restore rewards. Keep JSON backups private and off GitHub. Progress is local to this browser and site address. The new site calculates progress from the calendar and has its own journal. Use Collect all to catch up. Tap a date to preview it, then Exit preview to return. Central time applies. The halfway milestone is the first whole date at or beyond 50%.
+
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
